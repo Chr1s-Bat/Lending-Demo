@@ -19,6 +19,9 @@
             <a href="{{ route('debtors.index') }}" class="text-white hover:text-gray-200 font-medium">
                 Debtor
             </a>
+            <a href="{{ route('daily-collection.index') }}" class="text-white hover:text-gray-200 font-medium">
+                Daily Collection
+            </a>
         </div>
     </nav>
 
